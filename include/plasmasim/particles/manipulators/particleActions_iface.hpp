@@ -1,0 +1,22 @@
+
+#pragma once
+
+#include "plasmasim/particles/manipulators/IPairwiseOp_iface.hpp"
+#include "plasmasim/particles/manipulators/OneInputInterface_iface.hpp"
+#include "plasmasim/particles/manipulators/binary/Clone_iface.hpp"
+#include "plasmasim/particles/manipulators/binary/ReweightByDensity_iface.hpp"
+#include "plasmasim/particles/manipulators/binary/Spawn_iface.hpp"
+#include "plasmasim/particles/manipulators/binary/ReweightByProtons_iface.hpp"
+#include "plasmasim/particles/manipulators/binary/ReweightByFreeElectrons_iface.hpp"
+#include "plasmasim/particles/manipulators/generic/Free_iface.hpp"
+#include "plasmasim/particles/manipulators/generic/RandomizedFunctor_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/SetChargeState_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/CloneAttribute_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/momentum/BulkFlow_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/OriginAwareFunctor_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/position/CellOffsetWithRng_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/momentum/RelativisticMaxwell_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/Disabled_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/position/RandomPlacement_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/ThinMacroParticlesPerTileCell_iface.hpp"
+#include "plasmasim/particles/manipulators/singlePtcl/momentum/ThermalSpread_iface.hpp"
